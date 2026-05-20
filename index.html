@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Виктория Переяслова | Копирайтер</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap');
+        
+        :root {
+            --accent: 236 72 153;
+        }
+        
+        .tail-container {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Playfair Display', sans-serif;
+        }
+
+        .hero-bg {
+            background: linear-gradient(135deg, #1e1b4b 0%, #4c1d95 100%);
+        }
+
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4);
+        }
+
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: rgb(236 72 153);
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover:after {
+            width: 100%;
+        }
+
+        .timeline-dot {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.6; }
+        }
+
+        .typing {
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 3px solid rgb(236 72 153);
+            animation: typing 3.5s steps(30, end) forwards,
+                     blink-caret .75s step-end infinite;
+        }
+    </style>
+</head>
+<body class="tail-container bg-zinc-950 text-zinc-100">
+    <!-- NAV -->
+    <nav class="fixed top-0 w-full bg-zinc-950/80 backdrop-blur-lg z-50 border-b border-zinc-800">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 bg-gradient-to-br from-pink-500 to-violet-600 rounded-2xl flex items-center justify-center text-xl font-bold">ВП</div>
+                <span class="font-semibold text-2xl tracking-tight heading-font">Переяслова</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#about" class="nav-link text-zinc-300 hover:text-white transition-colors">Обо мне</a>
+                <a href="#experience" class="nav-link text-zinc-300 hover:text-white transition-colors">Опыт</a>
+                <a href="#skills" class="nav-link text-zinc-300 hover:text-white transition-colors">Навыки</a>
+                <a href="#portfolio" class="nav-link text-zinc-300 hover:text-white transition-colors">Кейсы</a>
+                <a href="#contact" class="nav-link text-zinc-300 hover:text-white transition-colors">Контакты</a>
+            </div>
+            <a href="#contact" 
+               class="px-6 py-3 bg-white text-zinc-900 rounded-2xl font-semibold text-sm hover:bg-pink-500 hover:text-white transition-all active:scale-95">
+                Связаться
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-bg min-h-screen flex items-center pt-20 relative overflow-hidden">
+        <!--div class="absolute inset-0 bg-[radial-gradient(at_center,#ffffff15_0%,transparent_70%)]"></div-->
+        
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-5 py-2 rounded-3xl text-sm border border-white/20">
+                    <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+                    Доступна к сотрудничеству
+                </div>
+                
+                <h1 class="text-6xl md:text-7xl font-bold leading-none heading-font tracking-tighter">
+                    Виктория<br>Переяслова
+                </h1>
+                
+                <div class="flex items-center gap-4">
+                    <div class="h-px w-16 bg-gradient-to-r from-transparent via-pink-500 to-transparent"></div>
+                    <p class="text-3xl text-pink-300 typing" id="typing-text">Копирайтер</p>
+                </div>
+                
+                <p class="text-xl text-zinc-400 max-w-md">
+                    2 года коммерческого опыта. Пишу тексты, которые продают, вдохновляют и запоминаются.
+                </p>
+                
+                <div class="flex gap-4">
+                    <!--a href="#contact" 
+                       class="px-8 py-4 bg-pink-600 hover:bg-pink-500 rounded-3xl font-semibold flex items-center gap-3 transition-all hover:scale-105">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span>Написать мне</span>
+                    </a-->
+                    <a href="https://github.com/vikkirurk" target="_blank" style="cursor: pointer;" 
+                       class="px-8 py-4 border border-white/30 hover:border-white/60 rounded-3xl font-medium transition-all">
+                        Посмотреть кейсы
+                    </a>
+                </div>
+                
+                <div class="flex items-center gap-8 text-sm pt-6">
+                    <div>
+                        <span class="block text-4xl font-semibold text-white">2+</span>
+                        <span class="text-zinc-400">года опыта</span>
+                    </div>
+                    <div>
+                        <span class="block text-4xl font-semibold text-white">80+</span>
+                        <span class="text-zinc-400">текстов в месяц</span>
+                    </div>
+                    <div>
+                        <span class="block text-4xl font-semibold text-white">15</span>
+                        <span class="text-zinc-400">клиентов</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Фото -->
+            <div class="relative flex justify-center">
+                <div class="w-80 h-80 md:w-96 md:h-96 rounded-[4rem] overflow-hidden border-8 border-white/10 shadow-2xl relative">
+                    <img src="https://sun9-17.userapi.com/s/v1/ig2/XSBxwYYJGZJNFxOfwm5TKh6EqkaP0NHmGRmtPgALING0_P7Uuqo66a5OFNOCJ7wmwgU5J63qoGeGhInDnUyAtdjr.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,1080x1440,1280x1707,1440x1920,1920x2560&from=bu&cs=1920x0" 
+                         alt="Виктория Переяслова"
+                         class="w-full h-full object-cover grayscale-[0.3] hover:grayscale-0 transition-all duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/60 via-transparent to-transparent"></div>
+                    
+                    <!-- floating badges -->
+                    <div class="absolute top-80 right-8 bg-zinc-900 border border-pink-400 text-pink-300 text-xs px-5 py-2 rounded-3xl flex items-center gap-2 shadow-xl">
+                        <i class="fa-solid fa-star"></i>
+                        <span>Топ-копирайтер</span>
+                    </div>
+                </div>
+                
+                <div class="absolute -bottom-6 -left-6 bg-zinc-900 px-6 py-4 rounded-3xl border border-white/10 shadow-2xl">
+                    <div class="flex items-center gap-4">
+                        <div class="text-emerald-400 text-3xl">📍</div>
+                        <div>
+                            <p class="font-medium">Ростов-на-Дону</p>
+                            <p class="text-xs text-zinc-400">Готова к удалёнке</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 flex flex-col items-center gap-2 text-xs tracking-widest">
+            <span class="opacity-60">ПРОКРУТИТЕ</span>
+            <i class="fa-solid fa-chevron-down animate-bounce"></i>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24 bg-zinc-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-16 items-center">
+                <div class="md:col-span-5">
+                    <h2 class="text-5xl heading-font font-semibold mb-6">Обо мне</h2>
+                    <div class="space-y-6 text-zinc-300 leading-relaxed">
+                        <p>Мне 19 лет, но за два года коммерческой работы я уже успела поработать с крупными брендами Ростовской области и создать более 800 продающих текстов.</p>
+                        <p>Специализируюсь на продающих текстах для лендингов, карточек товаров, email-рассылок, сценариях для Reels и VK Клипов. Пишу живо, эмоционально и с акцентом на конверсию.</p>
+                    </div>
+                    
+                    <div class="mt-10 flex items-center gap-4">
+                        <div class="bg-zinc-800 rounded-2xl px-6 py-5 text-center">
+                            <p class="text-3xl font-bold text-pink-400">01.12.2006</p>
+                            <p class="text-xs uppercase tracking-widest text-zinc-500">Дата рождения</p>
+                        </div>
+                        <div>
+                            <a href="https://t.me/vichka_679" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            class="hover:text-pink-400 transition-colors text-2xl">
+                            <i class="fa-brands fa-telegram"></i>
+                          </a>
+                                   
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:col-span-7 bg-zinc-800/50 rounded-3xl p-8 md:p-12 border border-white/5">
+                    <h3 class="text-pink-400 uppercase tracking-widest text-sm mb-6">Ключевые компетенции</h3>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="space-y-4">
+                            <div class="flex gap-4 items-start">
+                                <i class="fa-solid fa-pen-nib text-2xl text-pink-400 mt-1"></i>
+                                <div>
+                                    <p class="font-semibold">Продающие тексты</p>
+                                    <p class="text-sm text-zinc-400">Лендинги, карточки товаров, коммерческие предложения</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 items-start">
+                                <i class="fa-solid fa-bullhorn text-2xl text-pink-400 mt-1"></i>
+                                <div>
+                                    <p class="font-semibold">SMM-контент</p>
+                                    <p class="text-sm text-zinc-400">Посты, сторис, сценарии для видео</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex gap-4 items-start">
+                                <i class="fa-solid fa-envelope text-2xl text-pink-400 mt-1"></i>
+                                <div>
+                                    <p class="font-semibold">Email-маркетинг</p>
+                                    <p class="text-sm text-zinc-400">Рассылки с конверсией до 28%</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 items-start">
+                                <i class="fa-solid fa-chart-line text-2xl text-pink-400 mt-1"></i>
+                                <div>
+                                    <p class="font-semibold">SEO-тексты</p>
+                                    <p class="text-sm text-zinc-400">Статьи для блогов и Яндекс.Дзен</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="py-24 bg-black">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <h2 class="text-5xl heading-font font-semibold">Опыт работы</h2>
+                <p class="text-zinc-400">Ростовская область • 2023 — настоящее время</p>
+            </div>
+            
+            <div class="space-y-8">
+                <!-- Job 1 -->
+                <div class="grid md:grid-cols-12 gap-8 bg-zinc-900 rounded-3xl p-8 card-hover border border-white/5">
+                    <div class="md:col-span-4">
+                        <div class="text-pink-400 font-medium">Май 2025 — настоящее время</div>
+                        <div class="font-semibold text-xl mt-2">Главный копирайтер</div>
+                        <div class="text-zinc-400">«Южный Маркет» — маркетплейс Ростова</div>
+                    </div>
+                    <div class="md:col-span-8 text-zinc-300">
+                        <ul class="space-y-3 list-disc list-inside marker:text-pink-400">
+                            <li>Увеличение конверсии карточек товаров на 47% за 4 месяца</li>
+                            <li>Разработка фирменного tone of voice бренда</li>
+                            <li>Создание 300+ продающих описаний для WB и Ozon</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="grid md:grid-cols-12 gap-8 bg-zinc-900 rounded-3xl p-8 card-hover border border-white/5">
+                    <div class="md:col-span-4">
+                        <div class="text-pink-400 font-medium">Ноябрь 2024 — Апрель 2025</div>
+                        <div class="font-semibold text-xl mt-2">Копирайтер SMM</div>
+                        <div class="text-zinc-400">«Донской Кофе» — сеть кофеен (Ростов, Таганрог)</div>
+                    </div>
+                    <div class="md:col-span-8 text-zinc-300">
+                        <ul class="space-y-3 list-disc list-inside marker:text-pink-400">
+                            <li>Ведение аккаунтов VK и Telegram — рост подписчиков +12k</li>
+                            <li>Создание вирусных сценариев для Reels (средний охват 80к+)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="grid md:grid-cols-12 gap-8 bg-zinc-900 rounded-3xl p-8 card-hover border border-white/5">
+                    <div class="md:col-span-4">
+                        <div class="text-pink-400 font-medium">Июнь 2024 — Октябрь 2024</div>
+                        <div class="font-semibold text-xl mt-2">Контент-райтер</div>
+                        <div class="text-zinc-400">Агентство «Rostov Media»</div>
+                    </div>
+                    <div class="md:col-span-8 text-zinc-300">
+                        <ul class="space-y-3 list-disc list-inside marker:text-pink-400">
+                            <li>Написание текстов для 15 лендингов клиентов</li>
+                            <li>Работа с недвижимостью и автосалонами</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Job 4 -->
+                <div class="grid md:grid-cols-12 gap-8 bg-zinc-900 rounded-3xl p-8 card-hover border border-white/5">
+                    <div class="md:col-span-4">
+                        <div class="text-pink-400 font-medium">Февраль 2024 — Май 2024</div>
+                        <div class="font-semibold text-xl mt-2">Фриланс-копирайтер</div>
+                        <div class="text-zinc-400">Клиенты: «Азовский порт», «Новочеркасский электровоз»</div>
+                    </div>
+                    <div class="md:col-span-8 text-zinc-300">
+                        <p class="text-zinc-300">Создание коммерческих предложений и пресс-релизов.</p>
+                    </div>
+                </div>
+
+                <!-- Job 5 -->
+                <div class="grid md:grid-cols-12 gap-8 bg-zinc-900 rounded-3xl p-8 card-hover border border-white/5">
+                    <div class="md:col-span-4">
+                        <div class="text-pink-400 font-medium">Сентябрь 2023 — Январь 2024</div>
+                        <div class="font-semibold text-xl mt-2">Младший копирайтер</div>
+                        <div class="text-zinc-400">Рекламное агентство «Таганрог Продвижение»</div>
+                    </div>
+                    <div class="md:col-span-8 text-zinc-300">
+                        <p>Начало пути: первые коммерческие тексты и обучение у наставника.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-24 bg-zinc-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-5xl heading-font font-semibold text-center mb-16">Навыки и инструменты</h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-zinc-800 p-8 rounded-3xl text-center card-hover">
+                    <div class="text-5xl mb-4">✍️</div>
+                    <p class="font-semibold text-lg">Продающие тексты</p>
+                </div>
+                <div class="bg-zinc-800 p-8 rounded-3xl text-center card-hover">
+                    <div class="text-5xl mb-4">📱</div>
+                    <p class="font-semibold text-lg">SMM &amp; Reels</p>
+                </div>
+                <div class="bg-zinc-800 p-8 rounded-3xl text-center card-hover">
+                    <div class="text-5xl mb-4">📧</div>
+                    <p class="font-semibold text-lg">Email-рассылки</p>
+                </div>
+                <div class="bg-zinc-800 p-8 rounded-3xl text-center card-hover">
+                    <div class="text-5xl mb-4">🔍</div>
+                    <p class="font-semibold text-lg">SEO-копирайтинг</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 flex flex-wrap gap-3 justify-center">
+                <span class="px-5 py-2 bg-zinc-800 rounded-3xl text-sm">ChatGPT</span>
+                <span class="px-5 py-2 bg-zinc-800 rounded-3xl text-sm">Notion</span>
+                <span class="px-5 py-2 bg-zinc-800 rounded-3xl text-sm">Мириад</span>
+                <span class="px-5 py-2 bg-zinc-800 rounded-3xl text-sm">VK Реклама</span>
+                <span class="px-5 py-2 bg-zinc-800 rounded-3xl text-sm">Canva Pro</span>
+                <span class="px-5 py-2 bg-zinc-800 rounded-3xl text-sm">Google Docs</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="py-24 bg-black">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-5xl heading-font font-semibold mb-12 text-center">Последние кейсы</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-zinc-900 rounded-3xl overflow-hidden card-hover">
+                    <div class="h-64 bg-[url('https://picsum.photos/id/201/600/400')] bg-cover"></div>
+                    <div class="p-8">
+                        <span class="text-xs uppercase tracking-widest text-pink-400">«Южный Маркет»</span>
+                        <h4 class="font-semibold text-2xl mt-2">Карточки товаров</h4>
+                        <p class="text-zinc-400 mt-3">Рост конверсии на 47%</p>
+                    </div>
+                </div>
+                <div class="bg-zinc-900 rounded-3xl overflow-hidden card-hover">
+                    <div class="h-64 bg-[url('https://picsum.photos/id/251/600/400')] bg-cover"></div>
+                    <div class="p-8">
+                        <span class="text-xs uppercase tracking-widest text-pink-400">«Донской Кофе»</span>
+                        <h4 class="font-semibold text-2xl mt-2">SMM-контент</h4>
+                        <p class="text-zinc-400 mt-3">+12 000 подписчиков</p>
+                    </div>
+                </div>
+                <div class="bg-zinc-900 rounded-3xl overflow-hidden card-hover">
+                    <div class="h-64 bg-[url('https://picsum.photos/id/180/600/400')] bg-cover"></div>
+                    <div class="p-8">
+                        <span class="text-xs uppercase tracking-widest text-pink-400">ЖК «Александрия»</span>
+                        <h4 class="font-semibold text-2xl mt-2">Лендинг</h4>
+                        <p class="text-zinc-400 mt-3">Конверсия 9,8%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-24 bg-gradient-to-b from-black to-zinc-950">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-6xl heading-font font-semibold mb-8">Давайте создадим<br>что-то крутое вместе</h2>
+            <a href="mailto:viktoriapereaslova90@mail.ru" class="inline-flex items-center gap-4 bg-white text-zinc-950 px-10 py-6 rounded-3xl text-2xl font-medium hover:bg-pink-500 hover:text-white transition-all group">
+                 Написать в почту
+                 <span class="text-4xl group-hover:rotate-45 transition-transform">→</span>
+            </a>
+            
+            <div class="mt-16 flex justify-center gap-8 text-4xl">
+                <a href="https://t.me/vichka_679" target="_blank" class="hover:text-pink-400 transition-colors"><i class="fa-brands fa-telegram"></i></a>
+                <a href="https://vk.com/id510781604" target="_blank" class="hover:text-pink-400 transition-colors"><i class="fa-brands fa-vk"></i></a>
+                <a href="https://max.ru/u/f9LHodD0cOLw9V5JMlr3qSrED0rRzPsdQThcfpdavPA0HkLQ9s5271mnTNE" target="_blank" class="hover:text-pink-400 transition-colors text-2xl">
+                <i class="fa-solid fa-comment-dots"></i>
+            </a>
+            </div>
+            
+            <p class="text-zinc-500 mt-20 text-sm">© 2024 Виктория Александровна Переяслова. Ростов-на-Дону</p>
+        </div>
+    </section>
+
+    <script>
+        // Tailwind script already included via CDN
+        function initTailwind() {
+            // Already configured
+        }
+
+        // Typing animation
+        const typingText = document.getElementById('typing-text');
+        const texts = ["Копирайтер", "Контент-мейкер", "SMM-райтер", "Текст, который продаёт"];
+        let currentIndex = 0;
+
+        function typeNext() {
+            typingText.style.animation = 'none';
+            typingText.offsetHeight;
+            typingText.textContent = texts[currentIndex];
+            typingText.style.animation = 'typing 3s steps(30, end) forwards, blink-caret .75s step-end infinite';
+            
+            currentIndex = (currentIndex + 1) % texts.length;
+            setTimeout(typeNext, 4000);
+        }
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if (this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+
+        // Scroll animations
+        function handleScroll() {
+            const cards = document.querySelectorAll('.card-hover');
+            cards.forEach((card, index) => {
+                const rect = card.getBoundingClientRect();
+                if (rect.top < window.innerHeight * 0.85) {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }
+            });
+        }
+
+        window.addEventListener('scroll', handleScroll);
+        
+        // Init
+        window.onload = function() {
+            setTimeout(() => {
+                typeNext();
+            }, 1500);
+            
+            // Initial animation trigger
+            handleScroll();
+        };
+    </script>
+</body>
+</html>
